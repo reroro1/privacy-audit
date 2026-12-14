@@ -1,0 +1,22 @@
+{
+  "name": "virtual-company-privacy-audit",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "가상 회사(A·B·C사)의 개인정보 흐름을 ISMS-P 인증기준과 함께 보는 사이트",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-kr": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "marked": "^18.4.1"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}
